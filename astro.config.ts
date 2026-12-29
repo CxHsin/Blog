@@ -26,7 +26,7 @@ import config from './src/site.config.ts'
 // https://astro.build/config
 export default defineConfig({
   // Top-Level Options
-  site: 'http://127.0.0.1:4321',
+  site: 'https://cxin.vercel.app',
   // base: '/docs',
   trailingSlash: 'never',
 
