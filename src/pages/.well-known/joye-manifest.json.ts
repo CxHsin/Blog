@@ -14,7 +14,7 @@ import { buildSiteFs } from '@/components/terminal/fs/server'
  * Companion skill: see the site explorer workflow (TODO).
  */
 
-const SITE_URL = 'http://127.0.0.1:4321'
+const SITE_URL = 'https://cxin.vercel.app'
 
 const INSTRUCTIONS = `You're reading a structured map of Cxin's personal site.
 
@@ -30,7 +30,7 @@ Quick start:
 Suggested first reads: /about, /now, /README. Then ls /blog for posts.
 
 If you're a human exploring this URL: there's a richer interactive
-version at http://127.0.0.1:4321 — press \` (backtick) to open dev mode.`
+version at https://cxin.vercel.app — press \` (backtick) to open dev mode.`
 
 export const GET: APIRoute = async () => {
   const tree = await buildSiteFs()
